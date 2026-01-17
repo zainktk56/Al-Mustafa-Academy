@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL-Mustafa Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+
+    <header class="fixed w-full z-50 top-0 left-0 shadow-sm">
+        <div
+            class="brand-gradient text-white py-2 px-6 lg:px-12 flex justify-between items-center text-[11px] md:text-sm font-medium">
+            <div class="flex items-center gap-4 md:gap-8">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i> +92 3242513101
+                </span>
+                <span class="hidden md:flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i> mohammadsaadali786.92@gmail.com
+                </span>
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-location-dot"></i> Karachi, Pakistan
+            </div>
+        </div>
+
+        <nav class="bg-white px-6 lg:px-12 py-3 border-b border-gray-100">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+                <div class="flex items-center gap-3">
+                    <div class="logo-container">
+                        <svg viewBox="0 0 100 100" class="w-full h-full text-blue-600">
+                            <path fill="currentColor" d="M50 10 L90 90 L10 90 Z M50 30 L70 80 L30 80 Z" />
+                            <circle cx="50" cy="20" r="8" fill="#a825ff" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="logo-title">AL-Mustafa Academy</span>
+                        <span class="logo-subtitle">Excellence in Education</span>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="#" class="nav-item active-nav">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fa-solid fa-user-group icon-muted"></i> About
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fa-solid fa-book-open icon-muted"></i> Courses
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fa-solid fa-images icon-muted"></i> Gallery
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fa-solid fa-calendar-days icon-muted"></i> Contact
+                    </a>
+                </div>
+
+                <div class="flex items-center">
+                    <a href="#" class="apply-btn brand-gradient">
+                        Apply Now
+                    </a>
+                    <button id="mobile-toggle" class="md:hidden text-gray-700 text-2xl ml-4">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden flex-col bg-white mt-4 border-t pt-4 space-y-2 md:hidden">
+                <a href="#" class="nav-item active-nav px-4 py-3"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-user-group"></i> About</a>
+                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-book-open"></i> Courses</a>
+                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-images"></i> Gallery</a>
+                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-calendar-days"></i> Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const btn = document.getElementById('mobile-toggle');
+        const menu = document.getElementById('mobile-menu');
+        btn.onclick = () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        };
+    </script>
+</body>
+
+</html>

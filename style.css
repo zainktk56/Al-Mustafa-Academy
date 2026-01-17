@@ -1,0 +1,156 @@
+/* Custom Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Brand Gradients */
+.brand-gradient {
+    background: linear-gradient(90deg, #2b61ff 0%, #a825ff 100%) !important;
+}
+
+/* Logo Styling */
+.logo-container {
+    width: 40px;
+    height: 40px;
+}
+
+.logo-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #7c3aed;
+    text-transform: uppercase;
+    letter-spacing: -0.025em;
+    line-height: 1;
+}
+
+.logo-subtitle {
+    font-size: 10px;
+    font-weight: 700;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Navbar Link Items */
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 6px; 
+    padding: 8px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #4b5563;
+    transition: all 0.2s ease;
+    border-radius: 12px;
+}
+
+/* REDUCED ICON WIDTH */
+.nav-item i {
+    font-size: 14px; 
+    width: 14px;    
+    text-align: center;
+    display: inline-block;
+}
+
+.icon-muted {
+    color: #9ca3af;
+}
+
+.active-nav {
+    background-color: #f0f7ff;
+    color: #2b61ff !important;
+}
+
+.nav-item:hover {
+    color: #2b61ff !important;
+}
+
+/* REDUCED APPLY NOW BUTTON WIDTH */
+.apply-btn {
+    color: white;
+    padding: 8px 18px; /* Reduced horizontal padding from 28px to 18px */
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 15px;    /* Reduced font size from 17px to 15px */
+    box-shadow: 0 4px 12px rgba(43, 97, 255, 0.2);
+    transition: transform 0.2s ease;
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+.apply-btn:hover {
+    transform: scale(1.03);
+}
+
+/* Custom Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.brand-gradient {
+    background: linear-gradient(90deg, #2b61ff 0%, #a825ff 100%) !important;
+}
+
+.nav-item {
+    position: relative; /* Required for the underline positioning */
+    display: flex;
+    align-items: center;
+    gap: 6px; 
+    padding: 8px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #4b5563;
+    transition: all 0.3s ease;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+/* THE SLIDING LINE EFFECT */
+/* We target links that ARE NOT the active blue box */
+.nav-item:not(.active-nav)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%; /* Start from center */
+    width: 0;
+    height: 2px;
+    background: #2b61ff; /* The blue color from your photo */
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-item:not(.active-nav):hover::after {
+    width: 70%; /* Adjust this to make the line shorter or longer */
+}
+
+.nav-item:hover {
+    color: #2b61ff !important;
+}
+
+/* REDUCED ICON WIDTH */
+.nav-item i {
+    font-size: 14px; 
+    width: 14px;    
+    text-align: center;
+}
+
+.icon-muted {
+    color: #9ca3af;
+}
+
+/* Active Home Button (The one with the light blue background) */
+.active-nav {
+    background-color: #f0f7ff;
+    color: #2b61ff !important;
+}
+
+/* COMPACT APPLY NOW BUTTON */
+.apply-btn {
+    color: white;
+    padding: 8px 18px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 15px;
+    box-shadow: 0 4px 12px rgba(43, 97, 255, 0.2);
+    transition: transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.apply-btn:hover {
+    transform: scale(1.05);
+}
