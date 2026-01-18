@@ -5,90 +5,490 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AL-Mustafa Academy</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./Images/logo-Cu5aXvUH.png" type="image/x-icon">
 </head>
 
-<body class="bg-gray-50">
-
-    <header class="fixed w-full z-50 top-0 left-0 shadow-sm">
-        <div
-            class="brand-gradient text-white py-2 px-6 lg:px-12 flex justify-between items-center text-[11px] md:text-sm font-medium">
-            <div class="flex items-center gap-4 md:gap-8">
-                <span class="flex items-center gap-2">
-                    <i class="fa-solid fa-phone"></i> +92 3242513101
-                </span>
-                <span class="hidden md:flex items-center gap-2">
-                    <i class="fa-solid fa-envelope"></i> mohammadsaadali786.92@gmail.com
-                </span>
-            </div>
-            <div class="flex items-center gap-2">
-                <i class="fa-solid fa-location-dot"></i> Karachi, Pakistan
+<body>
+    <!-- HEADER SECTION -->
+    <header class="main-header">
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-group">
+                    <span class="info-item">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg>
+                        +92 3242513101
+                    </span>
+                    <span class="info-item hide-mobile">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                        mohammadsaadali786.92@gmail.com
+                    </span>
+                </div>
+                <div class="location-item">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                    </svg>
+                    Karachi, Pakistan
+                </div>
             </div>
         </div>
 
-        <nav class="bg-white px-6 lg:px-12 py-3 border-b border-gray-100">
-            <div class="max-w-7xl mx-auto flex justify-between items-center">
-
-                <div class="flex items-center gap-3">
-                    <div class="logo-container">
-                        <svg viewBox="0 0 100 100" class="w-full h-full text-blue-600">
-                            <path fill="currentColor" d="M50 10 L90 90 L10 90 Z M50 30 L70 80 L30 80 Z" />
-                            <circle cx="50" cy="20" r="8" fill="#a825ff" />
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo-wrapper">
+                    <div class="logo-img">
+                        <svg viewBox="0 0 100 100" width="45" height="45">
+                            <path fill="#2b61ff" d="M20 80 L50 20 L80 80 Z" />
+                            <path fill="#0033cc" d="M35 80 L50 50 L65 80 Z" />
+                            <circle cx="50" cy="15" r="7" fill="#a825ff" />
                         </svg>
                     </div>
-                    <div class="flex flex-col">
+                    <div class="logo-text">
                         <span class="logo-title">AL-Mustafa Academy</span>
                         <span class="logo-subtitle">Excellence in Education</span>
                     </div>
                 </div>
 
-                <div class="hidden md:flex items-center space-x-1">
-                    <a href="#" class="nav-item active-nav">
-                        <i class="fa-solid fa-house"></i> Home
-                    </a>
-                    <a href="#" class="nav-item">
-                        <i class="fa-solid fa-user-group icon-muted"></i> About
-                    </a>
-                    <a href="#" class="nav-item">
-                        <i class="fa-solid fa-book-open icon-muted"></i> Courses
-                    </a>
-                    <a href="#" class="nav-item">
-                        <i class="fa-solid fa-images icon-muted"></i> Gallery
-                    </a>
-                    <a href="#" class="nav-item">
-                        <i class="fa-solid fa-calendar-days icon-muted"></i> Contact
-                    </a>
-                </div>
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
 
-                <div class="flex items-center">
-                    <a href="#" class="apply-btn brand-gradient">
-                        Apply Now
-                    </a>
-                    <button id="mobile-toggle" class="md:hidden text-gray-700 text-2xl ml-4">
-                        <i class="fa-solid fa-bars-staggered"></i>
-                    </button>
+                <div class="nav-right-group">
+                    <div class="nav-links">
+                        <a href="#" class="nav-item active">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                            Home
+                        </a>
+                        <a href="#" class="nav-item">About</a>
+                        <a href="#" class="nav-item">Courses</a>
+                        <a href="#" class="nav-item">Gallery</a>
+                        <a href="#" class="nav-item">Contact</a>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
                 </div>
-            </div>
-
-            <div id="mobile-menu" class="hidden flex-col bg-white mt-4 border-t pt-4 space-y-2 md:hidden">
-                <a href="#" class="nav-item active-nav px-4 py-3"><i class="fa-solid fa-house"></i> Home</a>
-                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-user-group"></i> About</a>
-                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-book-open"></i> Courses</a>
-                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-images"></i> Gallery</a>
-                <a href="#" class="nav-item px-4 py-3"><i class="fa-solid fa-calendar-days"></i> Contact</a>
             </div>
         </nav>
     </header>
 
+    <!-- HERO SECTION -->
+    <main class="hero-section">
+        <div class="hero">
+            <div class="hero-text">
+                <h1>
+                    Building Skills<br>
+                    <span>For a Successful</span><br>
+                    <span>Future.</span>
+                </h1>
+                <p>
+                    We help students build practical digital skills, boost confidence, and grow with
+                    hands-on learning in a supportive environment.
+                </p>
+                <button class="cta">Get Started Today</button>
+            </div>
+
+            <div class="hero-media">
+                <div class="media-wrapper">
+                    <div class="ring"></div>
+                    <div class="image-container">
+                        <img src="https://academyalmustafa.netlify.app/assets/heroCircelImage-D2unBk8Y.png"
+                            alt="Student at AL-Mustafa Academy" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\"
+                            http://www.w3.org/2000/svg\" width=\"300\" height=\"300\" viewBox=\"0 0 300 300\">
+                        <rect width=\"100%\" height=\"100%\" fill=\"%23e2e8f0\" /><text x=\"50%\" y=\"50%\"
+                            font-family=\"Arial\" font-size=\"24\" fill=\"%2394a3b8\" text-anchor=\"middle\"
+                            dy=\".3em\">AL-Mustafa Academy</text></svg>'">
+                    </div>
+                    <div class="play-btn"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- COURSES SECTION -->
+    <section class="courses-section">
+        <span class="category-tag">COURSE CATEGORIES</span>
+        <h2 class="section-title">Popular Courses <span class="blue-text">To Learn</span></h2>
+        <div class="underline"></div>
+
+        <div class="course-grid">
+            <div class="card">
+                <div class="icon-box bg-blue">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
+                    </svg>
+                </div>
+                <h3>Web Development Basics</h3>
+                <p>Building modern and responsive websites</p>
+                <a href="#" class="learn-more blue-link">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="icon-box bg-green">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-9 14H5v-2h6v2zm4-4H5v-2h10v2zm4-4H5V8h14v2z" />
+                    </svg>
+                </div>
+                <h3>Modern Web Development (MERN)</h3>
+                <p>MERN-stack development with MongoDB, Express, React, and Node.js</p>
+                <a href="#" class="learn-more green-link">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="icon-box bg-orange">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M6 2c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6H6zm7 7V3.5L18.5 9H13z" />
+                    </svg>
+                </div>
+                <h3>Microsoft Office</h3>
+                <p>Microsoft Word, Excel, PowerPoint, and more</p>
+                <a href="#" class="learn-more orange-link">Learn More →</a>
+            </div>
+        </div>
+
+        <a href="#" class="view-all-btn">View All Courses →</a>
+    </section>
+
+    <!-- ACADEMY SECTION -->
+    <section class="academy-section">
+        <div class="container">
+            <div class="content-side">
+                <span class="sub-heading">WHO WE ARE</span>
+                <h2 class="main-title">Why Choose <span class="highlight">AL-Mustafa Academy?</span></h2>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="icon-box blue-theme">
+                            <span class="dot"></span>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Expert Instructors</h3>
+                            <p>Our courses are taught by experienced teachers who know their field well. They share
+                                practical knowledge and guide students step by step.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="icon-box green-theme">
+                            <span class="dot"></span>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Career Opportunities</h3>
+                            <p>We help students gain the skills and knowledge needed for good jobs. Our training and
+                                support prepare every student to do well.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="icon-box purple-theme">
+                            <span class="dot"></span>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Student Community</h3>
+                            <p>Join a friendly community of students who learn, share, and grow together. Make new
+                                friends and connections that last.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#" class="cta-button">
+                    Know About Us
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+
+            <div class="image-side">
+                <div class="illustration-card">
+                    <img src="https://academyalmustafa.netlify.app/assets/5230311-Cqvh_GlW.jpg"
+                        alt="Academy illustration" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\"
+                        http://www.w3.org/2000/svg\" width=\"400\" height=\"300\" viewBox=\"0 0 400 300\">
+                    <rect width=\"100%\" height=\"100%\" fill=\"%23f8fafc\" /><text x=\"50%\" y=\"50%\"
+                        font-family=\"Arial\" font-size=\"20\" fill=\"%2394a3b8\" text-anchor=\"middle\"
+                        dy=\".3em\">Academy Illustration</text></svg>'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+        <div class="decor-icon icon-q">?</div>
+        <div class="decor-icon icon-bulb">💡</div>
+        <div class="decor-icon icon-cap">🎓</div>
+
+        <div class="faq-container">
+            <header class="faq-header">
+                <span class="sub-heading">ABOUT US</span>
+                <h2 class="main-title">Find Helpful Answers Here</h2>
+            </header>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>What courses do we offer?</span>
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>We provide practical digital training designed to help you gain real-world skills and succeed
+                            in the tech industry.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="highlight-text">Learn the Skills That Matter</span>
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Our programs take you from beginner to advanced, giving you the knowledge and confidence to
+                            excel in tech careers.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Start Your Tech Journey</span>
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>At Al Mustafa Academy, we offer hands-on learning that prepares you for the digital world and
+                            future opportunities.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Your Path to a Digital Career</span>
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Gain in-demand skills through practical training and expert guidance, readying you for
+                            success in tech.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="feedback-section">
+        <div class="testimonals-div">
+            <div>
+                <p id="testimonals-heading">TESTIMONALS</p>
+            </div>
+            <div>
+                <h1 id="h1">Students <span id="feedback-heading">Feedback</span></h1>
+            </div>
+            <div>
+                <p>At AL-Mustafa Academy, our students' success speaks for itself. Here's what some of them have to say
+                    about their experience.</p>
+            </div>
+        </div>
+        <br>
+        <div class="feedback-container">
+            <div class="card-wrapper">
+                <div class="quote-badge">"</div>
+
+                <div class="testimonial-card active" id="testimonial1">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Perfect institute for web development learners! Sir Saad Ali teaches
+                        with clarity and focuses on practical skills."</p>
+                    <div class="user-footer">
+                        <div class="user-info">
+                            <div class="avatar">
+                                <svg width="35" height="35" viewBox="0 0 24 24" fill="#666">
+                                    <path
+                                        d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="name">Talib Hussain Khan</div>
+                                <div class="role">Web Development</div>
+                            </div>
+                        </div>
+                        <div class="controls">
+                            <button class="arrow-btn prev-btn">‹</button>
+                            <div class="dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                            </div>
+                            <button class="arrow-btn next-btn">›</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" id="testimonial2">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The environment is great for learning. The mentorship helped me
+                        understand complex MERN stack concepts very easily."</p>
+                    <div class="user-footer">
+                        <div class="user-info">
+                            <div class="avatar" style="background: #a825ff;">
+                                <svg width="35" height="35" viewBox="0 0 24 24" fill="#fff">
+                                    <path
+                                        d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="name">Ahmed Ali</div>
+                                <div class="role">MERN Stack</div>
+                            </div>
+                        </div>
+                        <div class="controls">
+                            <button class="arrow-btn prev-btn">‹</button>
+                            <div class="dots">
+                                <span class="dot" data-slide="0"></span>
+                                <span class="dot active" data-slide="1"></span>
+                            </div>
+                            <button class="arrow-btn next-btn">›</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-side">
+                <h2>People Love To <span class="blue">Learn</span> With Us</h2>
+                <p>Join thousands of successful students who have transformed their careers with our industry-leading
+                    courses and expert mentorship.</p>
+
+                <div class="numbers-row">
+                    <div>
+                        <span class="big-num">90%</span>
+                        <span class="stat-label">STUDENTS COMPLETE COURSE<br>SUCCESSFULLY</span>
+                    </div>
+                    <div>
+                        <span class="big-num-score">9/10</span>
+                        <span class="stat-label">USERS REPORTED BETTER LEARNING<br>OUTCOMES</span>
+                    </div>
+                </div>
+
+                <div class="white-shadow-box">
+                    <div class="mini-stat">
+                        <b>2K+</b>
+                        <span>Happy Students</span>
+                    </div>
+                    <div class="mini-stat">
+                        <b id="mini-stat-50">50+</b>
+                        <span>Projects Completed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">AL-Mustafa Academy</div>
+                <p>Empowering students with knowledge and skills for a successful future through quality education and
+                    holistic development.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">F</a>
+                    <a href="#" title="Instagram">I</a>
+                    <a href="#" title="Twitter">X</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>OUR COURSES</h3>
+                <ul>
+                    <li><a href="#">» Web Development</a></li>
+                    <li><a href="#">» Modern App Design</a></li>
+                    <li><a href="#">» Graphic Designing</a></li>
+                    <li><a href="#">» Digital Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>CONTACT INFO</h3>
+                <p><span>📍</span> Karachi, Pakistan</p>
+                <p><span>📞</span> +92 3242513101</p>
+                <p><span>✉️</span> help@almustafa.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright 2026 <span class="highlight">AL-Mustafa Academy</span>. All Rights Reserved</p>
+        </div>
+
+        <button class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    </footer>
+
     <script>
-        const btn = document.getElementById('mobile-toggle');
-        const menu = document.getElementById('mobile-menu');
-        btn.onclick = () => {
-            menu.classList.toggle('hidden');
-            menu.classList.toggle('flex');
-        };
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navRightGroup = document.querySelector('.nav-right-group');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navRightGroup.classList.toggle('show');
+            mobileMenuBtn.classList.toggle('active');
+        });
+
+        // Accordion Functionality
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const item = header.parentElement;
+                const isActive = item.classList.contains('active');
+
+                // Close all accordion items
+                document.querySelectorAll('.accordion-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Testimonial Slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.testimonial-card');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+
+        document.querySelectorAll('.arrow-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                if (e.target.classList.contains('next-btn')) {
+                    showSlide(currentSlide + 1);
+                } else if (e.target.classList.contains('prev-btn')) {
+                    showSlide(currentSlide - 1);
+                }
+            });
+        });
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const slideIndex = parseInt(dot.getAttribute('data-slide'));
+                showSlide(slideIndex);
+            });
+        });
     </script>
 </body>
 
